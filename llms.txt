@@ -1,0 +1,26 @@
+# Flottenversicherung Online
+
+> Wie eine Flottenversicherung funktioniert, ab wie vielen Fahrzeugen Tarife greifen und wovon der Beitrag abhängt. Mit Termin beim Versicherungsmakler.
+
+Betreiber: ENV Versicherungsmakler UG (haftungsbeschränkt), Sebastian Steinhuber, Berlin, § 34d Abs. 1 GewO.
+
+## Inhalt
+- [Startseite](https://flottenversicherungonline.de/): Wann lohnt sich eine Flottenversicherung für meinen Fuhrpark?
+
+## Ratgeber
+- [Gewerbliche Kfz](https://flottenversicherungonline.de/gewerbliche-kfz-versicherung/): Gewerbliche Kfz-Versicherung: Pflicht, Verwendungszweck, Kasko, Bausteine, Abgrenzung zur Betriebshaftpflicht und Angaben fürs Angebot
+- [Ab wie vielen Fahrzeugen](https://flottenversicherungonline.de/flottenversicherung-ab-wie-vielen-fahrzeugen/): Mindestgröße für Flottenversicherung und Kleinflotte: belegte Schwellen von R+V, Signal Iduna und Allianz, was mitzählt und was bei Zu- und Abgängen passiert
+- [Kosten](https://flottenversicherungonline.de/flottenversicherung-kosten/): Kosten der Flottenversicherung: Schadenverlaufs- und Stückpreismodell, Schadenquote und Umstufung, Stellschrauben, Angaben fürs Angebot, Kündigungsstichtag
+- [Firmenwagen](https://flottenversicherungonline.de/firmenwagen-versicherung/): Firmenwagen versichern: Halter und Versicherungsnehmer, Fahrerkreis, Privatfahrten, Unfall und Regress, Schadenfreiheitsrabatt, Poolfahrzeuge
+- [Bausteine](https://flottenversicherungonline.de/fahrerschutz-werkstattbindung-rabattschutz/): Bausteine der Flottenversicherung: Fahrerschutz, Rabattschutz, Schutzbrief, Insassenunfall, Eigenschäden, grobe Fahrlässigkeit, Kaskoumfang je Fahrzeugart
+- [UVV-Prüfung](https://flottenversicherungonline.de/uvv-pruefung-firmenwagen/): UVV-Prüfung für Firmenwagen: DGUV Vorschrift 70 § 57, Turnus, Dokumentation, Ausnahmen, Pflichten der Fahrer, Unterweisung
+- [Schadenquote](https://flottenversicherungonline.de/schadenquote-fuhrpark/): Schadenquote im Fuhrpark: Formel, Schadenaufwand mit Reserven, F-Klasse statt SF-Klasse, Umstufungstabellen der R+V, Schadenmeldung, Vorbeugung
+- [GAP-Deckung](https://flottenversicherungonline.de/gap-deckung-leasing-flotte/): GAP-Deckung bei Leasing und Finanzierung: was sie zahlt, 25-%-Grenze, was sie nicht ersetzt, Leasinggeber als Eigentümer, Totalschaden und Diebstahl
+- [Führerscheinkontrolle](https://flottenversicherungonline.de/fuehrerscheinkontrolle-arbeitgeber/): Führerscheinkontrolle durch den Arbeitgeber: § 21 StVG, kein gesetzlicher Turnus, DGUV Vorschrift 70 § 35, Unterweisung, Folgen in der Kfz-Haftpflicht
+- [Transporter und Lkw](https://flottenversicherungonline.de/transporter-lkw-versicherung/): Transporter und Lkw versicherst du so, wie sie zugelassen sind: als Pkw mit höchstens acht Sitzplätzen außer dem Fahrersitz oder zur Güterbeförderung als Lkw bis oder über 3,5 t zulässige Gesamtmasse. Die Kfz-Versicherung deckt dabei nicht die Ladung, und teure Aufbauten wie Ladekran oder Kühlaggregat sind etwa bei der R+V nur gegen Zuschlag mitversichert.
+- [E-Autos und Wallbox](https://flottenversicherungonline.de/e-autos-flotte-versichern/): E-Teile sind nur mitversichert, wenn das Bedingungswerk sie nennt. Die R+V versichert bei Fahrzeugen, die keine Pkw sind, in der Kasko Ladekabel, mobiles Ladegerät bis 1.000 Euro, Ladekarte bis 100 Euro und die fest mit dem Gebäude verbundene Wallbox bis 1.000 Euro mit; das GDV-Muster nennt keines dieser Teile. Die Wallbox am Firmenstandort kann je nach Vertrag zusätzlich in Betriebshaftpflicht und Gebäude- oder Inhaltsversicherung stehen.
+- [Dienstwagenüberlassung](https://flottenversicherungonline.de/dienstwagenueberlassung-car-policy/): Eine gesetzliche Pflicht zu Car Policy oder eigenem Überlassungsvertrag steht in den geprüften Normen nicht; die Überlassung ruht auf dem Arbeitsvertrag, und das Nachweisgesetz verlangt eine Niederschrift der Entgeltbestandteile. In die Überlassung gehören vor allem Regeln, an die die Kfz-Bedingungen Folgen knüpfen: berechtigte Fahrer, Fahrerlaubnis, Verwendungszweck, kein Fahren unter berauschenden Mitteln und Schadenmeldung binnen einer Woche, dazu Privatnutzung und, falls gewollt, ein Widerrufsvorbehalt mit benanntem Sachgrund.
+- [Kündigen und wechseln](https://flottenversicherungonline.de/flottenversicherung-kuendigen-wechseln/): Ordentlich kündigst du die Flottenversicherung zum Ablauf des Versicherungsjahres; nach GDV-Muster und R+V muss die Kündigung spätestens einen Monat vor Ablauf zugehen, bei einem Versicherungsjahr ab 1. Januar also bis 30. November. Außerordentlich geht es unter anderem nach einem Schaden, bei einer Beitragserhöhung auf Grund einer Anpassungsklausel (§ 40 VVG) und bei einer Verwendungsänderung mit mehr als 10 % Mehrbeitrag, nicht aber bei jeder Umstufung nach Schadenquote.
+
+## Über diese Seite
+- [Makler](https://flottenversicherungonline.de/makler/): Sebastian Steinhuber, Versicherungsmakler nach § 34d Abs. 1 GewO, Berlin
